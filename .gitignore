@@ -1,0 +1,10 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore data files
+# llama-7b-hf/
+*.safetensors
+*.json.gz
+.vscode/
+.autodl/

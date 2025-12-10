@@ -1,0 +1,1 @@
+pip install accelerate, transformers, datasets, sentencepiece
